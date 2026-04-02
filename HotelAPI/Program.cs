@@ -24,3 +24,9 @@ app.UseAuthorization();
 app.MapControllers();
 
 app.Run();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}

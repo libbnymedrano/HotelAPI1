@@ -1,17 +1,28 @@
-﻿namespace HotelAPI.Models
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace HotelAPI.Models 
 {
+    [Table("cliente")]
     public class Cliente
     {
+        [Key]
+        [Column("id_cliente")]
         public int IdCliente { get; set; }
 
-        public string Nombre { get; set; }
+        [Column("nombre")]
+        public string? Nombre { get; set; }
 
-        public string Apellido { get; set; }
+        [Column("apellido")]
+        public string? Apellido { get; set; }
 
-        public string Dpi { get; set; }
+        [Column("dpi")]
+        public string? Dpi { get; set; }
 
-        public string Telefono { get; set; }
+        [Column("telefono")]
+        public string? Telefono { get; set; }
 
-        public string Correo { get; set; }
+        [Column("correo")]
+        public string? Correo { get; set; }
     }
 }
